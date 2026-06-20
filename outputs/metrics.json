@@ -1,0 +1,9 @@
+{
+  "train_accuracy": 0.96116,
+  "test_accuracy": 0.89544,
+  "model": "TF-IDF + Logistic Regression",
+  "dataset": "IMDb movie reviews",
+  "preprocessing": "tokenization with common-token stopword removal",
+  "train_samples": 25000,
+  "test_samples": 25000
+}
